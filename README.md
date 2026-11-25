@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,45:312e81,100:be185d&height=210&section=header&text=AKILLESH%20K%20P&fontSize=54&fontColor=f5f3ff&animation=twinkling&fontAlignY=40&desc=FLIGHT%20DECK%20%E2%80%A2%20full-stack%20systems%20%E2%80%A2%20native%20android%20%E2%80%A2%20applied%20genai&descSize=15&descAlignY=64&descColor=fbcfe8" alt="Akillesh K P" width="100%"/>
+<img src="./assets/orbit.svg" alt="Akillesh K P" width="100%"/>
 
-<a href="https://github.com/Akillesh2006">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=F0ABFC&center=true&vCenter=true&width=780&lines=T-minus+0%3A+building+things+that+ship;Spring+Boot+%C2%B7+Next.js+%C2%B7+Kotlin+%C2%B7+Gemini;CIT+Chennai+%C2%B7+B.E.+CSE+%2728+%C2%B7+CGPA+8.04;440%2B+problems+solved+and+counting" alt="Typing status"/>
-</a>
+<img src="./assets/live-stats.svg" alt="Live LeetCode and GitHub stats" width="100%"/>
 
 <br/>
 
