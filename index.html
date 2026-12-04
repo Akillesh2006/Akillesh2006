@@ -1,672 +1,181 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="cyber">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Akillesh K P | Systems &amp; Full-Stack Engineer | Recruiter Telemetry HUD</title>
-  <meta name="description" content="Recruiter-Grade Engineering Portfolio &amp; Cyber Console of Akillesh K P - Chennai Institute of Technology B.E. CSE '28. Dual LeetCode &amp; GitHub Telemetry, Systems Architecture, and Production Projects.">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Akillesh K P // Orbit Station</title>
+<meta name="description" content="Akillesh K P - full-stack, native Android and applied GenAI engineer. Interactive portfolio with a live terminal, scroll-driven warp gate and live GitHub and LeetCode telemetry.">
+<meta name="theme-color" content="#05010f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=Orbitron:wght@600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <canvas id="matrix-canvas"></canvas>
-  <div class="ambient-orb orb-1"></div>
-  <div class="ambient-orb orb-2"></div>
-  <div class="ambient-orb orb-3"></div>
-  <div class="scanlines"></div>
-  <div id="toast-container"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="cursor" aria-hidden="true"></div>
 
-  <div class="app-container">
-    <header class="hud-navbar glass-panel">
-      <div class="brand-section">
-        <div class="operator-badge">
-          <span class="status-dot"></span>
-          <span>OPERATOR: AKILLESH K P</span>
-        </div>
-      </div>
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#terminal-section" class="nav-link">// TERMINAL</a></li>
-          <li><a href="#telemetry-section" class="nav-link">// DUAL_TELEMETRY</a></li>
-          <li><a href="#projects-section" class="nav-link">// ARCHITECTURES</a></li>
-          <li><a href="#experience-section" class="nav-link">// TRACK_RECORD</a></li>
-          <li><a href="#skills-section" class="nav-link">// SKILL_DNA</a></li>
-          <li><a href="#contact-section" class="nav-link">// CONNECT</a></li>
-        </ul>
-      </nav>
-      <div class="nav-actions">
-        <button id="scanline-toggle" class="icon-btn" title="Toggle CRT Scanline">?? CRT: ON</button>
-        <button id="sound-toggle" class="icon-btn" title="Toggle Web Audio Synthesizer">?? SFX: OFF</button>
-        <a href="https://www.linkedin.com/in/akileshkp" target="_blank" rel="noopener noreferrer" class="primary-btn">
-          <span>?? LINKEDIN</span>
-        </a>
-      </div>
-    </header>
-    <main>
-      <section id="terminal-section" class="hero-grid">
-        <div class="terminal-window">
-          <div class="terminal-header">
-            <div class="window-dots">
-              <span class="dot red"></span>
-              <span class="dot yellow"></span>
-              <span class="dot green"></span>
-            </div>
-            <div class="terminal-title">akillesh@quantum-terminal: ~ (recruiter-telemetry://v4.2.0)</div>
-            <div class="term-tag">zsh ? live</div>
-          </div>
-          <div class="terminal-body" id="terminal-output">
-            <div>
-              <span class="term-cyan">akillesh@quantum</span>:<span class="term-blue">~/identity</span>$ <span style="color:#fff">./boot-recruiter-brief.sh --rigor=PRO</span>
-            </div>
-            <div>
-              <span class="term-blue">[01] OPERATOR    :</span> <span class="term-cyan" style="font-weight:700">AKILLESH K P</span> | <span class="term-purple">Chennai Institute of Technology</span> <span class="term-gray">(B.E. CSE '28 ? CGPA: 8.04)</span>
-            </div>
-            <div>
-              <span class="term-blue">[02] CORE STACK  :</span> <span style="color:#f8fafc">Java (Spring Boot 3)</span> ? <span class="term-cyan">React / Vite</span> ? <span class="term-yellow">Node.js / Express</span> ? <span class="term-purple">Python / ML</span> ? <span class="term-blue">MySQL / AWS</span>
-            </div>
-            <div>
-              <span class="term-blue">[03] LIVE RIGOR  :</span> <span class="term-yellow">? LeetCode (@Akilleshcit): 440+ Solved</span> <span class="term-gray">(223 Easy | 208 Med | 9 Hard ? Rating: 1536 ? Rank 272k)</span>
-            </div>
-            <div>
-              <span class="term-blue">[04] TRACK RECORD:</span> <span class="term-green">? Google Android Virtual Intern</span> ? <span class="term-cyan">? Alfido Tech (Frontend)</span> ? <span class="term-purple">? Tiranex (UI/UX)</span>
-            </div>
-            <div>
-              <span class="term-blue">[05] PASSION     :</span> <span class="term-cyan">"Architecting high-concurrency microservices, AI-assisted workflows &amp; deterministic backends."</span>
-            </div>
-            <div class="typewriter-ticker">
-              <span id="typewriter-text">Loading trending industry telemetry...</span>
-            </div>
-            <div>
-              <span class="term-green">recruiter.status</span> <span class="term-gray">&gt;&gt; Ready for Software Engineering, Full-Stack &amp; Systems roles. Type <span class="term-yellow">'help'</span> or click pills below:</span>
-            </div>
-          </div>
-          <div style="padding: 0 1.25rem 1rem 1.25rem;">
-            <div class="command-chips">
-              <button class="cmd-chip" data-cmd="pitch">?? [pitch]</button>
-              <button class="cmd-chip" data-cmd="skills">? [skills]</button>
-              <button class="cmd-chip" data-cmd="projects">??? [projects]</button>
-              <button class="cmd-chip" data-cmd="leetcode">?? [leetcode]</button>
-              <button class="cmd-chip" data-cmd="experience">?? [experience]</button>
-              <button class="cmd-chip" data-cmd="contact">?? [contact]</button>
-              <button class="cmd-chip" data-cmd="hire">?? [hire]</button>
-              <button class="cmd-chip" data-cmd="clear">?? [clear]</button>
-            </div>
-            <div class="term-input-line">
-              <span class="term-prompt">akillesh@quantum:~$</span>
-              <input type="text" id="terminal-input" class="terminal-input" placeholder="Type a command (help, pitch, skills, projects, leetcode)..." autocomplete="off" spellcheck="false">
-            </div>
-          </div>
-        </div>
-
-        <div class="glass-panel profile-hud-card">
-          <div>
-            <div class="candidate-header">
-              <div class="sub-title">// SOFTWARE ENGINEERING CANDIDATE</div>
-              <h1 class="candidate-name">AKILLESH K P</h1>
-              <p class="candidate-role">Full-Stack Systems ? Distributed Backends ? Real-Time Telemetry</p>
-              <div class="academic-badge">
-                <span>???</span>
-                <span>Chennai Institute of Technology ? B.E. CSE ('28) ? <strong>CGPA: 8.04 / 10</strong></span>
-              </div>
-            </div>
-            <div class="metric-highlights">
-              <div class="metric-box">
-                <div class="metric-num">440+</div>
-                <div class="metric-label">LeetCode Solved</div>
-              </div>
-              <div class="metric-box">
-                <div class="metric-num">3</div>
-                <div class="metric-label">Internships Done</div>
-              </div>
-              <div class="metric-box">
-                <div class="metric-num">6+</div>
-                <div class="metric-label">Production Apps</div>
-              </div>
-            </div>
-          </div>
-          <div class="action-stack">
-            <div class="action-row">
-              <button id="copy-email-btn" class="primary-btn">
-                <span>?? COPY EMAIL</span>
-              </button>
-              <a href="https://www.linkedin.com/in/akileshkp" target="_blank" rel="noopener noreferrer" class="primary-btn" style="border-color: #3b82f6;">
-                <span>?? LINKEDIN</span>
-              </a>
-            </div>
-            <div class="action-row">
-              <a href="https://leetcode.com/u/Akilleshcit/" target="_blank" rel="noopener noreferrer" class="primary-btn" style="border-color: #f59e0b;">
-                <span>? LEETCODE (@Akilleshcit)</span>
-              </a>
-              <a href="https://github.com/Akillesh2006" target="_blank" rel="noopener noreferrer" class="primary-btn" style="border-color: #a855f7;">
-                <span>?? GITHUB (@Akillesh2006)</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="telemetry-section">
-        <div class="section-header">
-          <h2 class="section-title"><span class="hash">#01</span> DUAL TELEMETRY RADAR // Quantitative Proof-of-Work</h2>
-          <span class="section-badge">REAL-TIME SYNC ? RECRUITER VERIFIED</span>
-        </div>
-        <div class="telemetry-grid">
-          <div class="glass-panel telemetry-card">
-            <div class="telemetry-top">
-              <div class="platform-info">
-                <div class="platform-icon leetcode">?</div>
-                <div>
-                  <div class="platform-handle">LeetCode Telemetry</div>
-                  <div class="platform-sub">ID: <strong>@Akilleshcit</strong> (Routed to GitHub)</div>
-                </div>
-              </div>
-              <a href="https://leetcode.com/u/Akilleshcit/" target="_blank" rel="noopener noreferrer" class="repo-link">View Profile ?</a>
-            </div>
-            <div class="donut-stats-container">
-              <div class="circular-gauge">
-                <svg width="110" height="110" class="gauge-svg">
-                  <circle cx="55" cy="55" r="46" fill="transparent" stroke="rgba(255,255,255,0.08)" stroke-width="8"></circle>
-                  <circle id="lc-gauge-circle" cx="55" cy="55" r="46" fill="transparent" stroke="#00f0ff" stroke-width="8" stroke-dasharray="289" stroke-dashoffset="35" stroke-linecap="round"></circle>
-                </svg>
-                <div class="gauge-center">
-                  <div class="gauge-solved" id="lc-solved-count">440</div>
-                  <div class="gauge-label">Solved</div>
-                </div>
-              </div>
-              <div class="difficulty-bars">
-                <div class="diff-row">
-                  <div class="diff-header">
-                    <span style="color:#10b981">Easy</span>
-                    <span>223 / 968</span>
-                  </div>
-                  <div class="diff-progress">
-                    <div class="diff-fill easy" id="lc-easy-bar" style="width: 58%"></div>
-                  </div>
-                </div>
-                <div class="diff-row">
-                  <div class="diff-header">
-                    <span style="color:#f59e0b">Medium</span>
-                    <span>208 / 2122</span>
-                  </div>
-                  <div class="diff-progress">
-                    <div class="diff-fill med" id="lc-med-bar" style="width: 52%"></div>
-                  </div>
-                </div>
-                <div class="diff-row">
-                  <div class="diff-header">
-                    <span style="color:#ef4444">Hard</span>
-                    <span>9 / 979</span>
-                  </div>
-                  <div class="diff-progress">
-                    <div class="diff-fill hard" id="lc-hard-bar" style="width: 25%"></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="extra-metrics">
-              <div>
-                <div class="extra-val">1,536</div>
-                <div class="extra-lbl">Contest Rating</div>
-              </div>
-              <div>
-                <div class="extra-val">Top 35.5%</div>
-                <div class="extra-lbl">Global Percentile</div>
-              </div>
-              <div>
-                <div class="extra-val">50-Day</div>
-                <div class="extra-lbl">Streak Badge</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="glass-panel telemetry-card">
-            <div class="telemetry-top">
-              <div class="platform-info">
-                <div class="platform-icon github">??</div>
-                <div>
-                  <div class="platform-handle">GitHub Telemetry</div>
-                  <div class="platform-sub">ID: <strong>@Akillesh2006</strong></div>
-                </div>
-              </div>
-              <a href="https://github.com/Akillesh2006" target="_blank" rel="noopener noreferrer" class="repo-link">View Repos ?</a>
-            </div>
-            <div class="lang-distribution">
-              <div style="display:flex; justify-content:space-between; font-size:0.8rem; font-family:var(--font-mono); margin-bottom:0.2rem;">
-                <span style="color:var(--cyan-neon)">Core Language Distribution</span>
-                <span class="term-gray">Polyglot Engineer</span>
-              </div>
-              <div class="lang-bar">
-                <div class="lang-segment" style="width: 38%; background: #f1e05a;" title="JavaScript 38%"></div>
-                <div class="lang-segment" style="width: 28%; background: #b07219;" title="Java 28%"></div>
-                <div class="lang-segment" style="width: 18%; background: #3572A5;" title="Python 18%"></div>
-                <div class="lang-segment" style="width: 10%; background: #3178c6;" title="TypeScript 10%"></div>
-                <div class="lang-segment" style="width: 6%; background: #f34b7d;" title="C++ 6%"></div>
-              </div>
-              <div class="lang-legend">
-                <div class="legend-item"><span class="legend-dot" style="background:#f1e05a"></span> JavaScript</div>
-                <div class="legend-item"><span class="legend-dot" style="background:#b07219"></span> Java</div>
-                <div class="legend-item"><span class="legend-dot" style="background:#3572A5"></span> Python</div>
-                <div class="legend-item"><span class="legend-dot" style="background:#3178c6"></span> TypeScript</div>
-                <div class="legend-item"><span class="legend-dot" style="background:#f34b7d"></span> C++</div>
-              </div>
-            </div>
-            <div class="extra-metrics">
-              <div>
-                <div class="extra-val" id="gh-public-repos">18+</div>
-                <div class="extra-lbl">Public Repos</div>
-              </div>
-              <div>
-                <div class="extra-val" id="gh-followers">Active</div>
-                <div class="extra-lbl">Commit Velocity</div>
-              </div>
-              <div>
-                <div class="extra-val">119 Solved</div>
-                <div class="extra-lbl">SkillRack Drills</div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="projects-section">
-        <div class="section-header">
-          <h2 class="section-title"><span class="hash">#02</span> ARCHITECTURAL SYSTEMS // Featured Work</h2>
-          <div class="projects-filter-bar">
-            <button class="filter-btn active" data-filter="all">All Systems (6)</button>
-            <button class="filter-btn" data-filter="ai">AI &amp; Telemetry</button>
-            <button class="filter-btn" data-filter="fullstack">Full-Stack Web</button>
-            <button class="filter-btn" data-filter="systems">Enterprise &amp; ML</button>
-          </div>
-        </div>
-
-        <div class="projects-grid">
-          <article class="glass-panel project-card" data-category="ai fullstack">
-            <div>
-              <div class="project-top">
-                <span class="project-badge">FLAGSHIP ? AI EDTECH</span>
-                <span style="color:#10b981; font-family:var(--font-mono); font-size:0.75rem;">? Production</span>
-              </div>
-              <h3 class="project-name">SkillBridge</h3>
-              <p class="project-desc">AI-powered career intelligence platform that parses student resumes and generates personalized roadmaps, skill gap analyses, and guided interview preparation.</p>
-              <div class="architecture-diagram">[Resume Input PDF]
-       ?
-[Spring Boot Parsing Engine]
-       ?
-[AI Semantic Matching] ? [Personalized Roadmap]</div>
-              <div class="tech-tags">
-                <span class="tag">Java</span>
-                <span class="tag">Spring Boot</span>
-                <span class="tag">Maven</span>
-                <span class="tag">AI Engine</span>
-                <span class="tag">REST API</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <span class="term-gray" style="font-family:var(--font-mono); font-size:0.75rem;">Core AI Career Engine</span>
-              <a href="https://github.com/Akillesh2006/SkillBridge" target="_blank" rel="noopener noreferrer" class="repo-link">Repository ?</a>
-            </div>
-          </article>
-
-          <article class="glass-panel project-card" data-category="fullstack">
-            <div>
-              <div class="project-top">
-                <span class="project-badge">ENTERPRISE WEB</span>
-                <span style="color:#38bdf8; font-family:var(--font-mono); font-size:0.75rem;">? Deployed</span>
-              </div>
-              <h3 class="project-name">Campus Connect</h3>
-              <p class="project-desc">Cloud-based unified platform connecting the entire college community on a single pane ? live campus events, workshops, registration workflows, and verified JWT auth.</p>
-              <div class="architecture-diagram">[Vite + React 19 UI]
-       ?
-[Spring Boot 3 + JWT Security Bus]
-       ?
-[MySQL Relational Store + Event Stream]</div>
-              <div class="tech-tags">
-                <span class="tag">React</span>
-                <span class="tag">Vite</span>
-                <span class="tag">Tailwind CSS</span>
-                <span class="tag">Spring Boot 3</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">JWT</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <span class="term-gray" style="font-family:var(--font-mono); font-size:0.75rem;">Unified College Event Hub</span>
-              <a href="https://github.com/Akillesh2006/Campus-Connect" target="_blank" rel="noopener noreferrer" class="repo-link">Repository ?</a>
-            </div>
-          </article>
-
-          <article class="glass-panel project-card" data-category="ai systems">
-            <div>
-              <div class="project-top">
-                <span class="project-badge">TELEMETRY &amp; CLOUD</span>
-                <span style="color:#f59e0b; font-family:var(--font-mono); font-size:0.75rem;">? Active Build</span>
-              </div>
-              <h3 class="project-name">AI DevOps Telemetry Monitor</h3>
-              <p class="project-desc">Real-time system health and infrastructure monitoring platform for IT enterprises, analyzing system metrics with AI insights to predict anomalies before service outages.</p>
-              <div class="architecture-diagram">[System Metrics Sensor]
-       ?
-[Express / Socket.io Stream]
-       ?
-[AI Anomaly Detector] ? [Live Dashboard]</div>
-              <div class="tech-tags">
-                <span class="tag">JavaScript</span>
-                <span class="tag">Node.js</span>
-                <span class="tag">Socket.io</span>
-                <span class="tag">Express</span>
-                <span class="tag">AI Analytics</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <span class="term-gray" style="font-family:var(--font-mono); font-size:0.75rem;">Low-Overhead Telemetry</span>
-              <a href="https://github.com/Akillesh2006/AI-Powered-DevOps-Monitoring-Platform" target="_blank" rel="noopener noreferrer" class="repo-link">Repository ?</a>
-            </div>
-          </article>
-
-          <article class="glass-panel project-card" data-category="fullstack">
-            <div>
-              <div class="project-top">
-                <span class="project-badge">RURAL EDGE TECH</span>
-                <span style="color:#10b981; font-family:var(--font-mono); font-size:0.75rem;">? Impact</span>
-              </div>
-              <h3 class="project-name">Adaptive Community Education</h3>
-              <p class="project-desc">Community-driven educational platform designed for rural students with low-bandwidth optimization, interactive doubt forums, structured courses, and direct teacher interaction.</p>
-              <div class="architecture-diagram">[Rural Edge Client]
-       ?
-[PHP API + MySQL Data Store]
-       ?
-[Offline-Resilient Doubt Forum]</div>
-              <div class="tech-tags">
-                <span class="tag">HTML5/CSS3</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">PHP</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">Accessibility</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <span class="term-gray" style="font-family:var(--font-mono); font-size:0.75rem;">Social Impact Architecture</span>
-              <a href="https://github.com/Akillesh2006/Adaptive-Community" target="_blank" rel="noopener noreferrer" class="repo-link">Repository ?</a>
-            </div>
-          </article>
-
-          <article class="glass-panel project-card" data-category="ai systems">
-            <div>
-              <div class="project-top">
-                <span class="project-badge">MACHINE LEARNING</span>
-                <span style="color:#a855f7; font-family:var(--font-mono); font-size:0.75rem;">? ML Pipeline</span>
-              </div>
-              <h3 class="project-name">Smart Restocking ML Engine</h3>
-              <p class="project-desc">Machine learning system forecasting product inventory demand and automating procurement schedules, drastically reducing stockouts and minimizing holding costs.</p>
-              <div class="architecture-diagram">[Historical Sales Data]
-       ?
-[Pandas ML Predictive Regressor]
-       ?
-[Flask Microservice] ? [SQLite Inventory]</div>
-              <div class="tech-tags">
-                <span class="tag">Python</span>
-                <span class="tag">Machine Learning</span>
-                <span class="tag">Pandas</span>
-                <span class="tag">Flask</span>
-                <span class="tag">SQLite</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <span class="term-gray" style="font-family:var(--font-mono); font-size:0.75rem;">Supply Chain Forecasting</span>
-              <a href="https://github.com/Akillesh2006" target="_blank" rel="noopener noreferrer" class="repo-link">Repository ?</a>
-            </div>
-          </article>
-
-          <article class="glass-panel project-card" data-category="systems">
-            <div>
-              <div class="project-top">
-                <span class="project-badge">CORE JAVA ENTERPRISE</span>
-                <span style="color:#38bdf8; font-family:var(--font-mono); font-size:0.75rem;">? Complete</span>
-              </div>
-              <h3 class="project-name">Student Information System</h3>
-              <p class="project-desc">Robust desktop enterprise software to orchestrate institutional records, enrollment cycles, course allocations, and faculty workflows with full ACID-compliant CRUD operations.</p>
-              <div class="architecture-diagram">[Java Swing Desktop GUI]
-       ?
-[JDBC Enterprise DAO Layer]
-       ?
-[MySQL Relational Transaction Engine]</div>
-              <div class="tech-tags">
-                <span class="tag">Java</span>
-                <span class="tag">MySQL</span>
-                <span class="tag">Swing</span>
-                <span class="tag">JDBC</span>
-                <span class="tag">OOP Design</span>
-              </div>
-            </div>
-            <div class="project-footer">
-              <span class="term-gray" style="font-family:var(--font-mono); font-size:0.75rem;">Enterprise Desktop Architecture</span>
-              <a href="https://github.com/Akillesh2006" target="_blank" rel="noopener noreferrer" class="repo-link">Repository ?</a>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section id="experience-section">
-        <div class="section-header">
-          <h2 class="section-title"><span class="hash">#03</span> INDUSTRY TRACK RECORD // Internships</h2>
-          <span class="section-badge">PROVEN ENGINEERING IMPACT</span>
-        </div>
-        <div class="timeline-container">
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="glass-panel timeline-card">
-              <div class="exp-header">
-                <div>
-                  <h3 class="exp-role">UI/UX Engineering Intern ? <span class="exp-company">Tiranex</span></h3>
-                </div>
-                <span class="exp-date">May 2026 ? June 2026</span>
-              </div>
-              <ul class="exp-bullets">
-                <li>Architected scalable user interface components and streamlined critical UX navigation flows across digital products.</li>
-                <li>Engineered high-fidelity wireframes, interaction models, and design tokens driving executive product decisions.</li>
-                <li>Collaborated closely with cross-functional engineering teams to implement design systems into production code.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="glass-panel timeline-card">
-              <div class="exp-header">
-                <div>
-                  <h3 class="exp-role">Android Developer Virtual Intern ? <span class="exp-company">Google</span></h3>
-                </div>
-                <span class="exp-date">Oct 2025 ? Dec 2025</span>
-              </div>
-              <ul class="exp-bullets">
-                <li>Completed rigorous virtual internship focused on modern Android architecture patterns, Kotlin primitives, and Jetpack.</li>
-                <li>Gained deep hands-on expertise with MVVM state handling, asynchronous coroutines, and modular app development workflows.</li>
-                <li>Applied Android architectural guidelines to optimize mobile resource utilization and UI responsiveness.</li>
-              </ul>
-            </div>
-          </div>
-
-          <div class="timeline-item">
-            <div class="timeline-marker"></div>
-            <div class="glass-panel timeline-card">
-              <div class="exp-header">
-                <div>
-                  <h3 class="exp-role">Frontend Developer Intern ? <span class="exp-company">Alfido Tech</span></h3>
-                </div>
-                <span class="exp-date">May 2024 ? June 2024</span>
-              </div>
-              <ul class="exp-bullets">
-                <li>Developed modular, high-performance web pages utilizing semantic HTML5, CSS3 flexbox/grid, and vanilla JavaScript.</li>
-                <li>Integrated client interfaces with backend RESTful APIs, eliminating rendering bottlenecks and improving load times.</li>
-                <li>Implemented cross-browser responsive layouts adhering to modern web performance standards.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills-section">
-        <div class="section-header">
-          <h2 class="section-title"><span class="hash">#04</span> ENGINEERING CAPABILITY // Technical DNA</h2>
-          <span class="section-badge">FULL-STACK &amp; SYSTEMS RIGOR</span>
-        </div>
-        <div class="skills-grid">
-          <div class="glass-panel skill-category">
-            <div class="category-title"><span>??</span> Core Languages</div>
-            <div class="skill-pills">
-              <span class="skill-pill">C</span>
-              <span class="skill-pill">C++</span>
-              <span class="skill-pill">Java</span>
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">JavaScript</span>
-            </div>
-          </div>
-
-          <div class="glass-panel skill-category">
-            <div class="category-title"><span>??</span> Web Technologies</div>
-            <div class="skill-pills">
-              <span class="skill-pill">HTML5</span>
-              <span class="skill-pill">CSS3 / Vanilla CSS</span>
-              <span class="skill-pill">JavaScript (ES6+)</span>
-              <span class="skill-pill">React</span>
-              <span class="skill-pill">Vite</span>
-              <span class="skill-pill">Node.js</span>
-            </div>
-          </div>
-
-          <div class="glass-panel skill-category">
-            <div class="category-title"><span>??</span> Backend Frameworks</div>
-            <div class="skill-pills">
-              <span class="skill-pill">Spring Boot 3</span>
-              <span class="skill-pill">Express.js</span>
-              <span class="skill-pill">Flask</span>
-              <span class="skill-pill">Tailwind CSS</span>
-              <span class="skill-pill">RESTful APIs</span>
-              <span class="skill-pill">JWT Auth</span>
-            </div>
-          </div>
-
-          <div class="glass-panel skill-category">
-            <div class="category-title"><span>???</span> Databases &amp; Storage</div>
-            <div class="skill-pills">
-              <span class="skill-pill">MySQL</span>
-              <span class="skill-pill">SQLite</span>
-              <span class="skill-pill">MongoDB</span>
-              <span class="skill-pill">JDBC</span>
-              <span class="skill-pill">DBMS Concepts</span>
-            </div>
-          </div>
-
-          <div class="glass-panel skill-category">
-            <div class="category-title"><span>??</span> Cloud &amp; DevOps</div>
-            <div class="skill-pills">
-              <span class="skill-pill">AWS EC2</span>
-              <span class="skill-pill">CI/CD Basics</span>
-              <span class="skill-pill">System Telemetry</span>
-              <span class="skill-pill">Git / GitHub</span>
-              <span class="skill-pill">Postman</span>
-              <span class="skill-pill">VS Code</span>
-            </div>
-          </div>
-
-          <div class="glass-panel skill-category">
-            <div class="category-title"><span>??</span> Computer Science Rigor</div>
-            <div class="skill-pills">
-              <span class="skill-pill">Data Structures</span>
-              <span class="skill-pill">Algorithms</span>
-              <span class="skill-pill">OOP Architecture</span>
-              <span class="skill-pill">Operating Systems</span>
-              <span class="skill-pill">Problem Solving (440+ LC)</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="section-header" style="margin-top: 1.5rem;">
-          <h3 class="section-title" style="font-size:1.25rem;"><span class="hash">#05</span> CERTIFICATIONS &amp; QUANTITATIVE MASTERY</h3>
-        </div>
-        <div class="cert-grid">
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">??</span>
-            <div>
-              <div class="cert-name">CCNA (Cisco Certified Network Associate)</div>
-              <div class="cert-issuer">Cisco Networking Academy</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">???</span>
-            <div>
-              <div class="cert-name">ServiceNow Certification</div>
-              <div class="cert-issuer">ServiceNow Cloud Systems</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">??</span>
-            <div>
-              <div class="cert-name">Intro to Modern AI</div>
-              <div class="cert-issuer">Applied AI Foundations</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">??</span>
-            <div>
-              <div class="cert-name">Intro to Data Science</div>
-              <div class="cert-issuer">Statistical &amp; ML Modeling</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">??</span>
-            <div>
-              <div class="cert-name">Intro to Cybersecurity</div>
-              <div class="cert-issuer">Network &amp; Threat Defense</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">?</span>
-            <div>
-              <div class="cert-name">C++ Essential 1 &amp; 2</div>
-              <div class="cert-issuer">C++ Institute</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">??</span>
-            <div>
-              <div class="cert-name">IoT &amp; Digital Transformation</div>
-              <div class="cert-issuer">Connected Sensor Architectures</div>
-            </div>
-          </div>
-          <div class="glass-panel cert-card">
-            <span class="cert-icon">??</span>
-            <div>
-              <div class="cert-name">SkillRack: 119 Solved</div>
-              <div class="cert-issuer">C: 83 | C++: 7 | Python: 28 | Java: 1</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact-section">
-        <div class="glass-panel recruiter-contact-banner">
-          <div class="sub-title">// INITIATE DIRECT RECRUITER CONTACT</div>
-          <h2 class="banner-heading">Ready to Build Resilient Systems Together?</h2>
-          <p class="banner-sub">Currently seeking Software Engineering, Full-Stack, and Backend Intern/Full-Time roles. Direct channel open for engineering managers and technical recruiters.</p>
-          <div class="contact-action-row">
-            <a href="mailto:akilleshkp.cse2024@citchennai.net" class="primary-btn">
-              <span>?? EMAIL: akilleshkp.cse2024@citchennai.net</span>
-            </a>
-            <a href="https://www.linkedin.com/in/akileshkp" target="_blank" rel="noopener noreferrer" class="primary-btn" style="border-color:#38bdf8;">
-              <span>?? LINKEDIN: /in/akileshkp</span>
-            </a>
-            <a href="https://leetcode.com/u/Akilleshcit/" target="_blank" rel="noopener noreferrer" class="primary-btn" style="border-color:#f59e0b;">
-              <span>? LEETCODE: @Akilleshcit</span>
-            </a>
-            <a href="https://github.com/Akillesh2006" target="_blank" rel="noopener noreferrer" class="primary-btn" style="border-color:#a855f7;">
-              <span>?? GITHUB: @Akillesh2006</span>
-            </a>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="hud-footer">
-      <div>OPERATOR: <strong>AKILLESH K P</strong> ? B.E. Computer Science &amp; Engineering ? Chennai Institute of Technology ('28)</div>
-      <div style="margin-top:0.4rem; color:var(--text-dim);">Engineered with Precision &bull; Blue Glass Polymorphism HUD &bull; Dual Telemetry Active</div>
-    </footer>
+<!-- BOOT -->
+<div id="boot" role="dialog" aria-label="Boot sequence">
+  <canvas id="rain" aria-hidden="true"></canvas>
+  <div class="boot-box">
+    <pre id="bootlog" aria-live="polite"></pre>
+    <div class="boot-actions">
+      <button id="enter" hidden>[ ENTER ORBIT STATION ]</button>
+      <button id="skip" class="ghost">skip</button>
+    </div>
   </div>
-  <script src="script.js"></script>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top">AKILLESH<span>.K.P</span></a>
+  <nav aria-label="Sections">
+    <a href="#about">pilot</a><a href="#skills">skills</a><a href="#projects">payloads</a>
+    <a href="#journey">log</a><a href="#telemetry">telemetry</a><a href="#terminal">terminal</a>
+  </nav>
+  <button id="themeBtn" aria-label="Switch visual theme">THEME <b id="themeName">CYBER</b></button>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <p class="eyebrow">SYS://AKILLESH.NODE &nbsp;/&nbsp; <span class="live">&#9679; ONLINE</span></p>
+    <h1 class="glitch" data-text="AKILLESH K P">AKILLESH K P</h1>
+    <p class="role">&gt; <span id="typed"></span><i class="caret"></i></p>
+    <p class="lead">Computer Science undergraduate at CIT Chennai. I ship across the whole stack, from Spring Boot and Node backends to React and Next.js front ends and native Android in Kotlin, and I put generative AI to work where it measurably helps.</p>
+    <div class="cta">
+      <a class="btn" href="#projects">View payloads</a>
+      <a class="btn alt" href="#terminal">Open terminal</a>
+    </div>
+    <div class="hud-row">
+      <div><b data-count="440" id="hLc">0</b><span>LeetCode solved</span></div>
+      <div><b data-count="3">0</b><span>internships</span></div>
+      <div><b data-count="8.04" data-dec="2">0</b><span>CGPA</span></div>
+      <div><b data-count="7">0</b><span>certifications</span></div>
+    </div>
+    <a class="scroll-hint" href="#gate">scroll to warp &#8595;</a>
+  </section>
+
+  <!-- scroll-scrubbed warp gate -->
+  <section class="gate" id="gate" aria-label="Scroll-driven warp gate">
+    <div class="gate-sticky">
+      <canvas id="gatecv" aria-hidden="true"></canvas>
+      <div class="gate-copy">
+        <p id="gTag">01 // WARP GATE</p>
+        <h2 id="gTitle">SHIP &middot; MEASURE &middot; ITERATE</h2>
+        <p id="gSub">keep scrolling to cross the threshold</p>
+      </div>
+      <div class="gate-bar" aria-hidden="true"><i id="gBar"></i></div>
+    </div>
+  </section>
+
+  <section class="sec" id="about">
+    <h2 class="sh rv"><i>01</i> PILOT CARD</h2>
+    <div class="about-grid">
+      <div class="panel card-kv rv">
+        <dl>
+          <div><dt>CALLSIGN</dt><dd>Akillesh K P <em>(@Akillesh2006)</em></dd></div>
+          <div><dt>ACADEMY</dt><dd>Chennai Institute of Technology</dd></div>
+          <div><dt>PROGRAMME</dt><dd>B.E. Computer Science &amp; Engineering, 2024&ndash;2028</dd></div>
+          <div><dt>CGPA</dt><dd>8.04 / 10</dd></div>
+          <div><dt>HOME STACK</dt><dd>Java &middot; TypeScript &middot; Kotlin &middot; Python</dd></div>
+          <div><dt>ORBIT</dt><dd>Spring Boot 3 &middot; Node &middot; React / Next.js</dd></div>
+          <div><dt>STATUS</dt><dd><span class="live">&#9679;</span> open to SDE roles &amp; internships</dd></div>
+        </dl>
+      </div>
+      <div class="rv">
+        <h3 class="mini">CREW PRINCIPLES</h3>
+        <ol class="principles">
+          <li><b>Typed and deterministic first.</b> Clean, predictable code before any probabilistic AI goes on top.</li>
+          <li><b>Instrument everything.</b> If I can't watch it live, I can't scale it.</li>
+          <li><b>Ship, measure, iterate.</b> Small launches beat perfect plans.</li>
+        </ol>
+        <h3 class="mini">CLEARANCES</h3>
+        <ul class="chips" id="certs"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="skills">
+    <h2 class="sh rv"><i>02</i> SKILL CONSTELLATION</h2>
+    <p class="hint rv">Move your cursor through the field. Stars drift away from it. Hover a star to see where I've used it.</p>
+    <div class="skills-wrap rv"><canvas id="skillcv" aria-label="Interactive skill constellation"></canvas><div id="skTip" class="tip" hidden></div></div>
+  </section>
+
+  <section class="sec" id="projects">
+    <h2 class="sh rv"><i>03</i> PAYLOADS</h2>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section class="sec" id="journey">
+    <h2 class="sh rv"><i>04</i> FLIGHT LOG</h2>
+    <div class="timeline" id="timeline">
+      <div class="tl-line"><i id="tlFill"></i></div>
+      <article class="tl rv"><time>2024</time><h3>Joined CIT Chennai</h3><p>Started B.E. Computer Science &amp; Engineering. DSA and frontend foundations.</p></article>
+      <article class="tl rv"><time>MAY &ndash; JUN 2024</time><h3>Alfido Tech &middot; Frontend Developer Intern</h3><p>Responsive pages in HTML5, CSS3 and JavaScript, wired to REST APIs.</p></article>
+      <article class="tl rv"><time>OCT &ndash; DEC 2025</time><h3>Google &middot; Android Developer Virtual Intern</h3><p>Native Android modules in Kotlin with Jetpack Compose, MVVM and coroutines.</p></article>
+      <article class="tl rv"><time>MAY &ndash; JUN 2026</time><h3>Tiranex &middot; UI/UX Engineering Intern</h3><p>High-fidelity component systems, wireframes and design tokens turned into frontend code.</p></article>
+      <article class="tl rv next"><time>2027 &ndash; 2028</time><h3>Target: production-scale AI systems</h3><p>High-throughput, observable, distributed backends with applied GenAI on top.</p></article>
+    </div>
+  </section>
+
+  <section class="sec" id="telemetry">
+    <h2 class="sh rv"><i>05</i> LIVE TELEMETRY</h2>
+    <p class="hint rv" id="telNote">loading latest numbers&hellip;</p>
+    <div class="tel-grid">
+      <div class="panel rv">
+        <h3 class="mini">LEETCODE <span id="lcUser">@Akilleshcit</span></h3>
+        <div class="donut-row">
+          <canvas id="donut" width="220" height="220" aria-label="LeetCode solved breakdown"></canvas>
+          <ul class="legend" id="lcLegend"></ul>
+        </div>
+        <p class="kv"><span>CONTEST RATING</span><b id="lcRating">1,536</b></p>
+        <p class="kv"><span>TOP</span><b id="lcTop">35.55%</b></p>
+      </div>
+      <div class="panel rv">
+        <h3 class="mini">GITHUB <span>@Akillesh2006</span></h3>
+        <div class="tiles" id="ghTiles"></div>
+        <h3 class="mini">TOP LANGUAGES</h3>
+        <div id="langBars"></div>
+      </div>
+      <div class="panel rv wide">
+        <div>
+          <h3 class="mini">CONTRIBUTIONS <span>LAST 20 WEEKS</span></h3>
+          <div class="heat" id="heat"></div>
+          <p class="kv small"><span>CURRENT STREAK</span><b id="stk">&mdash;</b><span>LONGEST (1Y)</span><b id="lng">&mdash;</b><span>TOTAL (1Y)</span><b id="tot">&mdash;</b></p>
+        </div>
+        <div>
+          <h3 class="mini">LIVE FEED</h3>
+          <ul class="feed" id="feed"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="terminal">
+    <h2 class="sh rv"><i>06</i> TERMINAL</h2>
+    <p class="hint rv">A real, tiny shell. Try <code>help</code>, or tap a command below. Switch looks with <code>theme matrix</code>.</p>
+    <div class="term panel rv" id="term">
+      <div class="term-bar"><i></i><i></i><i></i><span>akillesh@orbit-station: ~</span></div>
+      <div class="term-out" id="termOut" aria-live="polite"></div>
+      <form class="term-in" id="termForm" autocomplete="off"><label for="termIn">$</label><input id="termIn" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal input"></form>
+    </div>
+    <div class="quick" id="quick"></div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="links">
+    <a href="https://github.com/Akillesh2006" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/akileshkp" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://leetcode.com/u/Akilleshcit/" target="_blank" rel="noopener">LeetCode</a>
+    <a href="mailto:akilleshkp.cse2024@citchennai.net">Email</a>
+  </div>
+  <p>transmission complete &middot; Akillesh K P &middot; CIT Chennai &#8217;28</p>
+</footer>
+
+<noscript><style>#boot{display:none}.hero,.rv,.nav{opacity:1!important;transform:none!important}</style><p style="position:fixed;bottom:12px;left:12px;color:#fff;z-index:200">This page is interactive and needs JavaScript. My profile lives at github.com/Akillesh2006.</p></noscript>
+<script src="script.js"></script>
 </body>
 </html>

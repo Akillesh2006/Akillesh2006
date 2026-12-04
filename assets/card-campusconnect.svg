@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 210" width="440" height="210" role="img" aria-label="CAMPUSCONNECT project card">
+<defs>
+<linearGradient id="bdcampusconnect" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<linearGradient id="bgcampusconnect" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#120626"/><stop offset="1" stop-color="#07020f"/></linearGradient>
+<pattern id="slcampusconnect" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" fill-opacity="0.22"/></pattern>
+<filter id="gcampusconnect" x="-30%" y="-30%" width="160%" height="160%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.run{stroke-dasharray:90 1194;animation:rn 4.5s linear infinite}
+@keyframes rn{to{stroke-dashoffset:-1284}}
+.arr{animation:ar 1.6s ease-in-out infinite}
+@keyframes ar{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+</style>
+<rect x="2" y="2" width="436" height="206" rx="14" fill="url(#bgcampusconnect)" stroke="#34d399" stroke-opacity="0.28" stroke-width="1"/>
+<rect x="2" y="2" width="436" height="206" rx="14" fill="url(#slcampusconnect)"/>
+<rect class="run" x="2" y="2" width="436" height="206" rx="14" fill="none" stroke="url(#bdcampusconnect)" stroke-width="2.5" filter="url(#gcampusconnect)"/>
+<text x="24" y="42" font-family="'Segoe UI','Helvetica Neue',Arial,'Liberation Sans',sans-serif" font-weight="800" font-size="19" fill="#f5f3ff" letter-spacing="1" textLength="159" lengthAdjust="spacingAndGlyphs" filter="url(#gcampusconnect)">CAMPUSCONNECT</text>
+<rect x="24" y="54" width="85.6" height="20" rx="10" fill="#34d399" fill-opacity="0.14" stroke="#34d399"/>
+<circle cx="38" cy="64" r="3.2" fill="#34d399"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<text x="48" y="68" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="700" fill="#34d399">WEB APP</text>
+<text x="24" y="104" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#c4b5fd">One place for campus life: events, clubs and</text><text x="24" y="122" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="11.5" fill="#c4b5fd">student collaboration in a fast, typed web app.</text>
+<rect x="24.0" y="164" width="63.5" height="20" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/><text x="55.8" y="178" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" fill="#f5f3ff">Next.js</text><rect x="95.5" y="164" width="83.0" height="20" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/><text x="137.0" y="178" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" fill="#f5f3ff">TypeScript</text><rect x="186.5" y="164" width="70.0" height="20" rx="10" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.55"/><text x="221.5" y="178" text-anchor="middle" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" fill="#f5f3ff">Tailwind</text>
+<text x="416" y="198" text-anchor="end" font-family="'JetBrains Mono','Cascadia Mono',Consolas,'DejaVu Sans Mono','Liberation Mono',monospace" font-size="10.5" font-weight="700" fill="#34d399">OPEN REPO <tspan class="arr">&#9656;</tspan></text>
+</svg>

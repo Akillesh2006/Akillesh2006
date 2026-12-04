@@ -1,15 +1,23 @@
 name: profile-sync
 
+# Keeps the live parts of the profile fresh: stats card, heatmap, activity ticker,
+# and data/profile.json (used by the interactive site).
+
 on:
   schedule:
-    - cron: "30 0 * * *"   # daily at 06:00 IST
-  workflow_dispatch:        # run it by hand from the Actions tab
+    - cron: "0 */6 * * *"      # every 6 hours
+  workflow_dispatch:            # run it by hand from the Actions tab
   push:
     paths:
       - "scripts/update_profile.py"
+      - ".github/workflows/profile-sync.yml"
 
 permissions:
   contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: true
 
 jobs:
   refresh:
@@ -21,7 +29,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate live stats card
+      - name: Generate live assets
         env:
           GH_USER: Akillesh2006
           LC_USER: Akilleshcit
@@ -32,6 +40,7 @@ jobs:
         run: |
           git config user.name "profile-sync[bot]"
           git config user.email "profile-sync@users.noreply.github.com"
-          git add assets/live-stats.svg
-          git diff --staged --quiet || git commit -m "chore: refresh live stats"
+          git add assets/live-stats.svg assets/live-feed.svg data/profile.json
+          git diff --staged --quiet || git commit -m "chore: refresh live profile data"
+          git pull --rebase --autostash
           git push
