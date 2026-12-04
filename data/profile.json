@@ -10,20 +10,20 @@
   },
   "github": {
     "user": "Akillesh2006",
-    "repos": 24,
+    "repos": 25,
     "followers": 0,
     "stars": 0,
     "languages": [
       {
         "name": "HTML",
-        "pct": 36.4
+        "pct": 31.8
       },
       {
         "name": "TypeScript",
         "pct": 18.2
       },
       {
-        "name": "Python",
+        "name": "JavaScript",
         "pct": 13.6
       }
     ]
@@ -32,7 +32,7 @@
     "weeks": 20,
     "streak": 1,
     "longest": 5,
-    "total": 178,
+    "total": 179,
     "days": [
       9,
       0,
@@ -173,7 +173,7 @@
       0,
       0,
       0,
-      2
+      3
     ]
   },
   "feed": [
@@ -186,8 +186,8 @@
     "PUSH 1 commit -> twin-conduit",
     "PUSH 1 commit -> ecosentinel",
     "LeetCode 449 solved",
-    "24 repos on GitHub"
+    "25 repos on GitHub"
   ],
   "last_activity": "2026-12-02",
-  "updated": "2026-12-04T07:44:47Z"
+  "updated": "2026-12-04T20:30:58Z"
 }
