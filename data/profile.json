@@ -1,8 +1,8 @@
 {
   "leetcode": {
     "user": "Akilleshcit",
-    "solved": 449,
-    "easy": 229,
+    "solved": 450,
+    "easy": 230,
     "medium": 211,
     "hard": 9,
     "rating": 1482,
@@ -30,11 +30,10 @@
   },
   "contributions": {
     "weeks": 20,
-    "streak": 1,
+    "streak": 0,
     "longest": 5,
     "total": 179,
     "days": [
-      0,
       1,
       9,
       0,
@@ -173,6 +172,7 @@
       0,
       0,
       3,
+      0,
       0
     ]
   },
@@ -185,9 +185,9 @@
     "PUSH 1 commit -> doodlemind",
     "PUSH 1 commit -> doodlemind",
     "PUSH 1 commit -> twin-conduit",
-    "LeetCode 449 solved",
+    "LeetCode 450 solved",
     "25 repos on GitHub"
   ],
   "last_activity": "2026-12-04",
-  "updated": "2026-12-05T20:06:45Z"
+  "updated": "2026-12-06T06:40:21Z"
 }
