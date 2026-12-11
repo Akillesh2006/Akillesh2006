@@ -5,8 +5,8 @@
     "easy": 230,
     "medium": 211,
     "hard": 9,
-    "rating": 1482,
-    "top": 50.65
+    "rating": 1470,
+    "top": 54.7
   },
   "github": {
     "user": "Akillesh2006",
@@ -34,7 +34,6 @@
     "longest": 5,
     "total": 180,
     "days": [
-      0,
       0,
       0,
       3,
@@ -173,7 +172,8 @@
       0,
       0,
       0,
-      1
+      1,
+      0
     ]
   },
   "feed": [
@@ -189,5 +189,5 @@
     "25 repos on GitHub"
   ],
   "last_activity": "2026-12-04",
-  "updated": "2026-12-10T13:47:29Z"
+  "updated": "2026-12-11T09:00:32Z"
 }
