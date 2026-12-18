@@ -195,7 +195,7 @@
 <rect x="859" y="81" width="10" height="10" rx="2" fill="#1a1238" opacity="0.9"><animate attributeName="opacity" from="0" to="0.9" begin="1.14s" dur=".4s" fill="freeze"/></rect>
 <rect x="859" y="94" width="10" height="10" rx="2" fill="#1a1238" opacity="0.9"><animate attributeName="opacity" from="0" to="0.9" begin="1.14s" dur=".4s" fill="freeze"/></rect>
 <rect x="859" y="107" width="10" height="10" rx="2" fill="#5b1b63" opacity="1"><animate attributeName="opacity" from="0" to="1" begin="1.14s" dur=".4s" fill="freeze"/></rect>
-<rect x="859" y="120" width="10" height="10" rx="2" fill="#5b1b63" opacity="1"><animate attributeName="opacity" from="0" to="1" begin="1.14s" dur=".4s" fill="freeze"/></rect>
+<rect x="859" y="120" width="10" height="10" rx="2" fill="#a3219a" opacity="1"><animate attributeName="opacity" from="0" to="1" begin="1.14s" dur=".4s" fill="freeze"/></rect>
 <text x="612" y="150" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#6b6a8f" font-weight="400" text-anchor="start" >LESS</text>
 <rect x="640" y="142" width="10" height="10" rx="2" fill="#1a1238"/>
 <rect x="654" y="142" width="10" height="10" rx="2" fill="#5b1b63"/>
@@ -211,6 +211,6 @@
 <text x="858" y="242" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace" font-size="18" fill="#22d3ee" font-weight="800" text-anchor="end" filter="url(#glow)">5d</text>
 <rect x="612" y="262" width="260" height="36" rx="6" fill="#120a2c" stroke="#a78bfa" stroke-opacity=".35"/>
 <text x="626" y="284" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace" font-size="9" fill="#6b6a8f" font-weight="600" text-anchor="start" letter-spacing="1">TOTAL (1Y)</text>
-<text x="858" y="286" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace" font-size="18" fill="#a78bfa" font-weight="800" text-anchor="end" filter="url(#glow)">183</text>
+<text x="858" y="286" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace" font-size="18" fill="#a78bfa" font-weight="800" text-anchor="end" filter="url(#glow)">184</text>
 <text x="612" y="322" font-family="'JetBrains Mono','DejaVu Sans Mono',Consolas,monospace" font-size="8" fill="#6b6a8f" font-weight="400" text-anchor="start" >calendar needs GITHUB_TOKEN in the Action</text>
 </svg>
