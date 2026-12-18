@@ -5,8 +5,8 @@
     "easy": 231,
     "medium": 211,
     "hard": 9,
-    "rating": 1470,
-    "top": 54.7
+    "rating": 1451,
+    "top": 61.83
   },
   "github": {
     "user": "Akillesh2006",
@@ -16,23 +16,23 @@
     "languages": [
       {
         "name": "HTML",
-        "pct": 27.3
+        "pct": 26.1
       },
       {
         "name": "TypeScript",
-        "pct": 22.7
+        "pct": 21.7
       },
       {
         "name": "JavaScript",
-        "pct": 13.6
+        "pct": 17.4
       }
     ]
   },
   "contributions": {
     "weeks": 20,
-    "streak": 1,
+    "streak": 2,
     "longest": 5,
-    "total": 181,
+    "total": 183,
     "days": [
       0,
       0,
@@ -173,7 +173,7 @@
       0,
       0,
       1,
-      0
+      2
     ]
   },
   "feed": [
@@ -189,5 +189,5 @@
     "26 repos on GitHub"
   ],
   "last_activity": "2026-12-04",
-  "updated": "2026-12-18T04:39:40Z"
+  "updated": "2026-12-18T12:16:21Z"
 }
